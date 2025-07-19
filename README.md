@@ -9,7 +9,7 @@ Hello! My name is **Michael**, but I go by **arrowplane** online.
 - 8 years of experience. Fluent in:
   - HTML
   - CSS
-  - JavaScript
+  - JavaScript (TS, NODE)
   - Python
 - 📚 **Currently Learning**:
   - Go
@@ -35,3 +35,4 @@ Hello! My name is **Michael**, but I go by **arrowplane** online.
 - **Photography Portfolio** on Instagram.
 - **Edited** For DuperTrooper on YouTube
 - **Developed** RoyalG's Management Bot on **Discord** *For the YouTuber RoyalG)
+- **Developed** Airen's Custom Management Bot on **Discord** for his community. (Youtuber Airen)

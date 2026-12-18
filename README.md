@@ -1,38 +1,34 @@
-## About Me
+# Michael Liu
 
-Hello! My name is **Michael**, but I go by **arrowplane** online.
+Software developer, founder and creative based in Vancouver, Canada.
 
-### 🎮 **Gaming**:
-- Peak **600** in **Valorant**.
+I'm interested in building thoughtfully designed software, understanding complex systems, and turning ambitious ideas into products people genuinely enjoy using.
 
-### 👨‍💻 **Programming**:
-- 8 years of experience. Fluent in:
-  - HTML
-  - CSS
-  - JavaScript (TS, NODE)
-  - Python
-- 📚 **Currently Learning**:
-  - Go
-  - C#
-  - C++
-  - Lua
-  - Java
+### Currently building
 
-### ✈️ **Aviation Enthusiast**:
-- Currently training for a **Private Pilot’s License (PPL)** in **Canada**.
-- Fascinated by aviation tech and flight simulation.
+**[Leafen](https://leafen.app)** — A native learning workspace for students.
 
-### 🏙️ **Location**:
-- Based in **Vancouver, BC**, **Canada**.
+Leafen brings together digital handwriting, course organization, collaborative study and contextual AI assistance. I'm currently focused on building an exceptional notebook experience, with particular attention to rendering performance, native interaction design, local-first architecture and data reliability.
 
-### 💡 **Hobbies & Interests**:
-- Tech innovation & building cool projects.
-- Photography (check out my Instagram @arrowplane_photos)
-- Exploring new programming languages & frameworks.
+### Engineering interests
 
-### 🏆 **things ive done?**:
-- **SKILLS CANADA 2025** participant, competing in **Saskatchewan** (February).
-- **Photography Portfolio** on Instagram.
-- **Edited** For DuperTrooper on YouTube
-- **Developed** RoyalG's Management Bot on **Discord** *For the YouTuber RoyalG)
-- **Developed** Airen's Custom Management Bot on **Discord** for his community. (Youtuber Airen)
+- Native Apple development and high-performance interfaces
+- Software architecture and distributed systems
+- AI-assisted software engineering and agent orchestration
+- Performance optimization and developer tooling
+- Product design and human-computer interaction
+
+### Selected work
+
+- **Leafen** — Founder and developer of a native educational software platform.
+- **Lumei** — Discord application development and community infrastructure.
+- **AI engineering efficiency** — Research into context consumption, agent orchestration and development workflow optimization across large-scale coding sessions.
+- **Freelance development** — Custom applications, websites and community management systems.
+
+### Beyond software
+
+I'm also passionate about aviation, photography and cinematography. I've worked on event media productions, led videography teams, and enjoy documenting the places and experiences that make life interesting.
+
+---
+
+Building, learning, and figuring things out along the way.
